@@ -10,7 +10,7 @@ abstract: >-
   the manuscript's figures and tables.
 version: "1.0"
 license: MIT
-repository-code: "https://github.com/bdherna/viirs-fire-classifier"
+repository-code: "https://github.com/bdherna/viirs-fire-classifier-v1"
 keywords:
   - VIIRS
   - active fire

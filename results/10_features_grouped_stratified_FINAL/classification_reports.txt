@@ -1,0 +1,22 @@
+VALIDATION
+                    precision    recall  f1-score   support
+
+static_heat_source     0.8945    0.9155    0.9048     12823
+   vegetation_fire     0.9534    0.9550    0.9542     44374
+  agriculture_fire     0.8109    0.7902    0.8005     14779
+
+          accuracy                         0.9142     71976
+         macro avg     0.8863    0.8869    0.8865     71976
+      weighted avg     0.9137    0.9142    0.9139     71976
+
+
+TEST
+                    precision    recall  f1-score   support
+
+static_heat_source     0.9327    0.9076    0.9200     12587
+   vegetation_fire     0.9494    0.9516    0.9505     44514
+  agriculture_fire     0.7985    0.8125    0.8054     13635
+
+          accuracy                         0.9169     70736
+         macro avg     0.8936    0.8905    0.8920     70736
+      weighted avg     0.9174    0.9169    0.9171     70736

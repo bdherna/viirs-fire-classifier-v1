@@ -1,0 +1,74 @@
+# ---- Local configuration (machine-specific paths) ----
+configs/paths.yaml
+
+# ---- Data and outputs: never commit ----
+data/
+outputs/
+models/
+predictions/
+static_masks/
+
+# Large tabular / array formats
+*.csv
+*.csv.gz
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.nc
+*.zarr/
+*.npy
+*.npz
+*.zip
+*.gz
+*.tar
+*.7z
+
+# Model artifacts
+*.pkl
+*.pickle
+*.joblib
+*.sav
+
+# Geospatial
+*.tif
+*.tiff
+*.vrt
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qmd
+*.sbn
+*.sbx
+*.gpkg
+*.geojson
+*.kml
+*.kmz
+
+# Documents (manuscripts, reviews)
+*.docx
+*.pdf
+
+# Small, final result tables are committed on purpose
+!results/**/*.csv
+!results/**/*.txt
+
+# ---- Python / Jupyter ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

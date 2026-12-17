@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "viirs-fire-classifier: code for 'Design of an improved satellite thermal detection classification system using historical, contextual, and radiometric features'"
+abstract: >-
+  Code to build, train, validate, and deploy a random forest that classifies
+  VIIRS 375 m active fire detections over the contiguous United States as
+  landscape fires, agricultural fires, or static heat sources
+  (model run 10_features_grouped_stratified_FINAL), plus the scripts behind
+  the manuscript's figures and tables.
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/bdherna/viirs-fire-classifier"
+keywords:
+  - VIIRS
+  - active fire
+  - static heat sources
+  - gas flaring
+  - agricultural fires
+  - random forest
+authors:
+  - given-names: Bryan D.
+    family-names: Hernandez
+    affiliation: "Department of Earth System Science, University of California, Irvine"
+  - given-names: Yang
+    family-names: Chen
+    affiliation: "Department of Earth System Science, University of California, Irvine"
+  - given-names: Rebecca C.
+    family-names: Scholten
+    affiliation: "Department of Earth System Science, University of California, Irvine"
+  - given-names: Louis
+    family-names: Giglio
+    affiliation: "Department of Geographical Sciences, University of Maryland"
+  - given-names: Wilfrid
+    family-names: Schroeder
+    affiliation: "National Oceanic and Atmospheric Administration"
+  - given-names: Douglas C.
+    family-names: Morton
+    affiliation: "Biospheric Sciences Laboratory, NASA Goddard Space Flight Center"
+  - given-names: Zeb
+    family-names: Becker
+    affiliation: "Earth System Science Interdisciplinary Center, University of Maryland"
+  - given-names: James T.
+    family-names: Randerson
+    affiliation: "Department of Earth System Science, University of California, Irvine"

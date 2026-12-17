@@ -1,0 +1,14 @@
+num_features,train_det_f1,val_det_f1,train_cell_f1,val_cell_f1,train_det_acc,val_det_acc,train_cell_acc,val_cell_acc,train_val_gap_cell_f1,last_feature_included,feature_removed_next
+16,0.9472,0.862,0.9673,0.8854,0.9546,0.8918,0.9731,0.9152,0.0819,unique_years_detected_5year_prior,None (Full Set)
+15,0.9447,0.8616,0.9654,0.8842,0.9525,0.8915,0.9716,0.9142,0.0813,detection_count_5year_prior,unique_years_detected_5year_prior
+14,0.9448,0.8611,0.9655,0.8848,0.9526,0.8911,0.9716,0.9147,0.0807,T4,detection_count_5year_prior
+13,0.943,0.8601,0.9649,0.8822,0.9511,0.89,0.9712,0.9129,0.0827,detection_count_year_prior,T4
+12,0.9432,0.86,0.9652,0.8844,0.9514,0.8897,0.9715,0.9141,0.0808,months_detected_5year_prior,detection_count_year_prior
+11,0.9425,0.8568,0.9633,0.8814,0.9513,0.8878,0.9705,0.9125,0.0819,neighboring_months_detected_5year_prior,months_detected_5year_prior
+10,0.9423,0.8594,0.9637,0.8853,0.9511,0.8893,0.9709,0.9149,0.0785,neighboring_unique_calendar_months_5year_prior,neighboring_months_detected_5year_prior
+9,0.9427,0.8453,0.9642,0.8674,0.9515,0.8809,0.9712,0.9045,0.0968,unique_calendar_months_5year_prior,neighboring_unique_calendar_months_5year_prior
+8,0.9301,0.8254,0.9594,0.8564,0.9415,0.8662,0.9674,0.8967,0.103,NormFRP,unique_calendar_months_5year_prior
+7,0.9246,0.822,0.9558,0.8494,0.9365,0.8633,0.9642,0.8918,0.1064,neighboring_unique_years_detected_5year_prior,NormFRP
+6,0.9188,0.8153,0.9547,0.8489,0.9317,0.8582,0.9635,0.8916,0.1059,FRP,neighboring_unique_years_detected_5year_prior
+5,0.8995,0.7885,0.9409,0.8345,0.9136,0.8327,0.9513,0.8781,0.1065,neighboring_cells_detection_count_prior_year,FRP
+4,0.8805,0.7617,0.9308,0.8145,0.897,0.8073,0.9427,0.8588,0.1163,MeanDT,neighboring_cells_detection_count_prior_year

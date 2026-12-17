@@ -1,0 +1,47 @@
+# Copy this file to configs/paths.yaml (git-ignored) and point each entry at
+# your local copy of the data. Relative paths resolve against the repo root.
+
+# Working directory for the labeled training parquet and all model outputs.
+# Scripts write models to <ml_data_dir>/models/<RUN_NAME>/.
+ml_data_dir: data/ml
+
+# Yearly CONUS VIIRS detection CSVs, named viirs_detections_<year>.csv.
+# The model needs the target year plus the 5 prior years (2012-2025 for 2017-2025 deployment).
+yearly_viirs_dir: data/raw/yearly_viirs_reports
+
+# Only used by RasterCellFireModel.classify_tile() (tile=<name>/data.parquet); not used by the FINAL pipeline.
+viirs_tiles_dir: data/raw/viirs_tiles
+
+# --- Inputs for 01_build_labeled_dataset.py ---
+static_sources_csv: data/raw/static_sources_compiled.csv
+additional_static_sources_csv: data/raw/industrial_sources/all_steeloilgascoalsolar.csv
+mtbs_perimeters_shp: data/raw/mtbs_perimeter_data/mtbs_perims_DD.shp
+cdl_raster: data/raw/2017_30m_cdls/2017_30m_cdls.tif   # USDA Cropland Data Layer, 2017
+ghs_built_up_rasters:                                  # GHS-BUILT-S E2018 R2023A tiles used for CONUS
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R6_C11/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R6_C11.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R6_C9/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R6_C9.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R6_C10/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R6_C10.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C9/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C9.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C8/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C8.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C12/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C12.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C11/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C11.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C10/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R5_C10.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R4_C8/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R4_C8.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R4_C11/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R4_C11.tif
+  - data/raw/GHS/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R4_C10/GHS_BUILT_S_E2018_GLOBE_R2023A_54009_10_V1_0_R4_C10.tif
+
+# --- Inputs for validation scripts ---
+wfigs_perimeters_shp: data/raw/WFIGS_Interagency_Perimeters/Perimeters.shp
+viirs_c2_monthly_dir: data/raw/VNP14IMGML          # monthly VNP14IMGML.<YYYYMM>.C2.04.csv files
+
+# Where validation scripts write their CSV outputs.
+# Figure scripts read <outputs_dir>/new_type_outputs/merged_new_type_predictions.csv.gz
+# (written by scripts/10_viirs_type_comparison.py).
+outputs_dir: outputs
+
+# --- Inputs and outputs for scripts/figures and scripts/tables ---
+figures_dir: outputs/figures
+conus_shp: data/raw/CONUS/CONUS.shp
+permian_basin_shp: data/raw/PBGSP_GIS/GIS_data/Boundary_PermianBasin_StudyArea_NAD27.shp   # Dutton et al. (2005)
+bakken_shp: data/raw/NorthDakota_Bakken_Formation_Gas_Field/NorthDakota_Bakken_Formation_Gas_Field.shp
+eagle_ford_shp: data/raw/EagleFordShale/EagleFordShale.shp                                 # EIA (2015)

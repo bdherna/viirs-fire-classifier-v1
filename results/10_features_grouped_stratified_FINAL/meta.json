@@ -1,0 +1,49 @@
+{
+  "year": 2017,
+  "run_name": "10_features_grouped_stratified_FINAL",
+  "split_method": "StratifiedGroupKFold (grouped by grid_cell_key)",
+  "feature_columns": [
+    "is_night",
+    "neighboring_detection_count_5year_prior",
+    "T5",
+    "MeanDT",
+    "neighboring_cells_detection_count_prior_year",
+    "FRP",
+    "neighboring_unique_years_detected_5year_prior",
+    "NormFRP",
+    "unique_calendar_months_5year_prior",
+    "neighboring_unique_calendar_months_5year_prior"
+  ],
+  "num_features": 10,
+  "rf_params": {
+    "n_estimators": 500,
+    "max_depth": 15,
+    "min_samples_split": 4,
+    "min_samples_leaf": 12,
+    "random_state": 42,
+    "class_weight": "balanced",
+    "n_jobs": -1
+  },
+  "cell_aggregator": "mean",
+  "train_samples": 214881,
+  "val_samples": 71976,
+  "test_samples": 70736,
+  "train_scores": {
+    "det_f1_macro": 0.8919143754489207,
+    "det_accuracy": 0.9056268353181528,
+    "cell_f1_macro": 0.9261106588022424,
+    "cell_accuracy": 0.9391244456233916
+  },
+  "val_scores": {
+    "det_f1_macro": 0.8524796783487743,
+    "det_accuracy": 0.8796126486606647,
+    "cell_f1_macro": 0.886506974468288,
+    "cell_accuracy": 0.9141519395354006
+  },
+  "test_scores": {
+    "det_f1_macro": 0.8579247456595537,
+    "det_accuracy": 0.8829167609138204,
+    "cell_f1_macro": 0.8919726201387874,
+    "cell_accuracy": 0.9169305586971274
+  }
+}

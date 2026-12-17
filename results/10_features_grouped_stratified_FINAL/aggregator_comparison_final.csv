@@ -1,0 +1,4 @@
+aggregator,val_macro_f1,val_accuracy
+mean,0.8865,0.9142
+median,0.8863,0.914
+majority,0.8853,0.9134

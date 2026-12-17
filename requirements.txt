@@ -1,0 +1,17 @@
+# Developed with Python 3.13.
+# scikit-learn is pinned to the version that wrote fire_classifier_grid.pkl (read from the pickle);
+# other versions may refuse to load it or behave differently.
+scikit-learn==1.7.2
+numpy>=2.0
+pandas
+joblib
+scipy
+pyarrow          # parquet I/O for the labeled training dataset
+geopandas
+shapely
+rasterio
+pyyaml           # configs/paths.yaml
+# figure scripts
+matplotlib
+seaborn
+contextily       # Esri World Imagery basemaps (Figures 2, 13)

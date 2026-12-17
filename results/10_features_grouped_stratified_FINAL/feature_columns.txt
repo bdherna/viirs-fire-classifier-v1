@@ -1,0 +1,10 @@
+is_night
+neighboring_detection_count_5year_prior
+T5
+MeanDT
+neighboring_cells_detection_count_prior_year
+FRP
+neighboring_unique_years_detected_5year_prior
+NormFRP
+unique_calendar_months_5year_prior
+neighboring_unique_calendar_months_5year_prior
